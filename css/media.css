@@ -1,0 +1,213 @@
+@media (max-width: 575px) {
+  .xs-100 {
+    width: 100%;
+  }
+  .xs-50 {
+    width: 50%;
+  }
+  .xs-33 {
+    width: 33.33%;
+  }
+  .xs-25 {
+    width: 25%;
+  }
+}
+/* sm */
+@media screen and (min-width: 576px) {
+
+  .copyright{
+    text-align: center;
+  }
+}
+/* md */
+@media (min-width: 768px) {
+  .hero-content,
+  .hero-img {
+    width: 100%;
+  }
+  .hero-content h1 {
+    font-size: 72px;
+  }
+  .title h2{
+    font-size: 48px;
+  }
+  .title p,
+  .benefits .font-18{
+  font-size: 20px;
+  }
+  h3{
+    font-size: 30px;
+  }
+  h4{
+    font-size: 24px;
+  }
+  .title .black-box{
+    display: block;
+  }
+  .content p{
+    font-size: 18px;
+  }
+  .detail-list{
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+  }
+  .detail-list ul{
+    width: 50%;
+  }
+  .feature p{
+  font-size: 18px;
+}
+footer h5{
+  font-size: 24px;
+}
+.foot-categories .links a,
+footer p{
+  font-size: 18px;
+}
+footer .foot-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.foot-categories{
+  width:calc(30% - 10px);
+}
+.foot-contact{
+  width: calc(70% - 10px);
+}
+.menu-items{
+  width: 40%;
+}
+}
+/* lg */
+@media (min-width: 1024px) {
+  .hero .main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .hero-content,
+  .hero-img{
+    width: calc(50% - 20px);
+  }
+  .hero-content p {
+    width: 90%;
+  }
+  .hero-img {
+    transform: rotate(3deg);
+  }
+  .article-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+  .latest-articles .article{
+    display: flex;
+    gap: 20px;
+  }
+  .latest-articles .article .image{
+    width: calc(30% - 20px);
+  }
+  .latest-articles .article .content{
+    width: calc(70% - 20px);
+  }
+  .articles .latest-articles{
+    width: calc(66.66% - 10px );
+  }
+  .articles .aside{
+    width: 33.33%;
+  }
+  .auther-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .auther .layover .auther-cards .card{
+    width: calc(50% - 20px);
+  }
+  .participate{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .join .participate .benefits{
+    width: calc(60% - 20px);
+  }
+  .participate .benefits button{
+    font-size: 24px;
+  }
+  .participate .feedback{
+    width: calc(40% - 20px);
+  }
+  .menu-items{
+  width: 30%;
+}
+}
+/* xl */
+@media (min-width: 1200px) {
+
+  header .container,
+  .container {
+    width: 85%;
+  }
+   header .menu-bar,
+   .menu-items{
+    display: none;
+}
+  header .links {
+    display: block;
+  }
+  header button {
+    display: inline-block;
+  }
+  .latest-articles .article .detail-list ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .detail-list ul:first-of-type{
+    width: 70%;
+    justify-content: space-between;
+  }
+   .auther .layover .auther-cards .card{
+    width: calc(33.33% - 20px);
+  }
+  footer .review{
+    width: calc(40% - 10px);
+  }
+  .foot-categories{
+  width: calc(20% - 10px);
+}
+.foot-contact{
+  width: calc(40% - 10px);
+}
+.copyright{
+  display: flex;
+  justify-content: space-between;
+}
+
+}
+/* 2xl */
+@media (min-width: 1400px) {
+  .xxl-100 {
+    width: 100%;
+  }
+  .xxl-50 {
+    width: 50%;
+  }
+  .xxl-33 {
+    width: 33.33%;
+  }
+  .xxl-25 {
+    width: 25%;
+  }
+}
